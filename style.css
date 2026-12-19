@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Gabarito", sans-serif;
+  font-weight: 400;
+}
+
+.navbar {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: solid black 1px;
+  gap: 15px;
+  align-items: center;
+}
+
+.navbar__s1_title {
+  color: #a435f0;
+}
+
+.navbar__s2 {
+  padding: 10px;
+  border: solid black 1px;
+  border-radius: 25px;
+  width: 60%;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.navbar__s2 input {
+  border: none;
+  width: 100%;
+  font-size: 15px;
+}
+
+.navbar__s2 input:focus {
+  outline: none;
+}
+
+.navbar__s3 {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.categories {
+  display: flex;
+  padding: 12px;
+  border-bottom: solid black 1px;
+  justify-content: space-around;
+}
+
+.categories p {
+  background-color: #a435f0;
+  color: white;
+  padding: 12px;
+  border-radius: 30px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.categories p:active {
+    transform: scale(1.1);
+}
+
+
+.learning-menu {
+    position: relative;
+    cursor: pointer;
+}
+
+.learning-popup {
+    display: none;
+    position: absolute;
+    top: 30px;
+    right: 0;
+    width: 200px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid gray;
+    box-shadow: 0px 2px 5px gray;
+}
+
+.learning-menu:hover .learning-popup {
+    display: block;
+}
+
+.banner img {
+  width: 100%;
+}
+
+.banner {
+    position: relative;
+}
+
+.banner__offer {
+    position: absolute;
+    top: 30%;
+    left: 8%;
+    background-color: white;
+    padding: 20px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.banner__offer:hover {
+    transform: scale(0.9);
+}
+
+.recommanded {
+  padding: 12px;
+}
+
+.recommanded_container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.course-card {
+  width: 250px;
+}
+
+.course-card img {
+  height: 60%;
+  width: 100%;
+}
+
+.topics {
+  padding: 12px;
+}
+
+.topics_container {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.topics_container p {
+  border: solid gray 2px;
+  padding: 10px;
+  flex-grow: 1;
+  flex-basis: 25%;
+}
+
+.popular {
+  padding: 10px;
+}
+
+.popular__container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.footer {
+  padding: 30px;
+  background-color: black;
+  color: white;
+}
+
+.footer__one p {
+  margin: 20px;
+}
+
+.footer__one {
+  display: flex;
+  gap: 10px;
+}
+
+.footer__two {
+  margin: 20px;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
